@@ -1,0 +1,19 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+uploads/*
+!uploads/.gitkeep
+
+reports/*
+!reports/.gitkeep
+# Backup files
+app_backup.py
+*.bak
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db
